@@ -1,5 +1,9 @@
-Welcome to the NBookStorage wiki!  
-Save your books and edit the meta of them by this plugin!
+Welcome to the NBookStorage wiki!
+
+***
+This plugin can save your books.  
+Then you can get them as a writeable ones or written ones.  
+You can also set the title, author, generation of the books.
 
 ***
 Use Cases:

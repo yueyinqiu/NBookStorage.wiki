@@ -1,6 +1,3 @@
-Welcome to the NBookStorage wiki!
-
-***
 This plugin can save your books.  
 Then you can get them as a writeable ones or written ones.  
 You can also set the title, author, generation of the books.

@@ -16,5 +16,5 @@ Use Cases:
 **To change a book's author:**
 - Hold the book in your hand;
 - Issue '/nbooks override temp';
-- Issue '/nbooks meta author temp Notch'.
-- Issue '/nbooks get temp WRITTEN_BOOK'
+- Issue '/nbooks meta author temp Notch';
+- Issue '/nbooks get temp WRITTEN_BOOK'.

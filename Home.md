@@ -30,4 +30,4 @@ Please contact us if you can provide the translation of a language which is not 
 ***
 Donation:
 
-It's not necessary, but it may help us: [github.com/yueyinqiu/yueyinqiu.github.io/wiki/Donation-Links](//github.com/yueyinqiu/yueyinqiu.github.io/wiki/Donation-Links)
+It's not necessary: [github.com/yueyinqiu/yueyinqiu.github.io/wiki/Donation-Links](//github.com/yueyinqiu/yueyinqiu.github.io/wiki/Donation-Links).
